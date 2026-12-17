@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>航海日誌（Koukai Nisshi）</title>
+<style>
+  :root{ --bg:#EFEDE2; --card:#fff; --ink:#1B2233; --soft:#5B6473; --line:#D9D5C6; }
+  @media (prefers-color-scheme: dark){ :root{ --bg:#141A26; --card:#1D2433; --ink:#E8E6DD; --soft:#A7AEBB; --line:#2E3647; } }
+  body{ margin:0; background:var(--bg); color:var(--ink); font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif; line-height:1.8; }
+  main{ max-width:720px; margin:0 auto; padding:32px 16px 48px; }
+  .card{ background:var(--card); border:1px solid var(--line); border-radius:8px; padding:24px 28px; }
+  h1{ font-size:24px; margin:0 0 4px; }
+  h2{ font-size:17px; margin:24px 0 6px; }
+  p, li{ font-size:15px; }
+  .sub{ color:var(--soft); margin:0 0 16px; }
+  a{ color:inherit; }
+  footer{ margin-top:20px; font-size:13px; color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>🧭 航海日誌</h1>
+    <p class="sub">Koukai Nisshi — a private diary app</p>
+
+    <p>航海日誌は、個人で使う日記のアプリです。Windows のアプリと、iPhone・iPad で読むための Web版があります。</p>
+
+    <h2>できること</h2>
+    <ul>
+      <li>日々の記録を、文章・画像・ファイルと一緒に書く</li>
+      <li>画像への書き込み、印刷・PDF への書き出し</li>
+      <li>メモ・TO DO リスト、カレンダー</li>
+    </ul>
+
+    <h2>データの置き場所</h2>
+    <p>記録は利用者が決めた合言葉で暗号化され、<b>利用者自身の Google ドライブ</b>に保存されます。作者のサーバーはなく、記録を作者や第三者が見ることはできません。Google ドライブへの許可は、このアプリが作ったファイルだけを扱う範囲（drive.file）に限っています。</p>
+
+    <p>English: Koukai Nisshi is a personal diary app. Entries are encrypted with the user's passphrase and stored only in the user's own Google Drive (drive.file scope). There is no server operated by the developer.</p>
+
+    <footer>
+      <a href="privacy.html">プライバシーポリシー（Privacy Policy）</a> ・
+      <a href="./">Web版を開く</a>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
